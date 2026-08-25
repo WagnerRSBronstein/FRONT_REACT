@@ -1,0 +1,136 @@
+.lista {
+  width: 100%;
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.lista h2 {
+  margin-bottom: 30px;
+  text-align: center;
+  color: #111;
+  font-size: 32px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  min-height: 360px;
+  padding: 24px;
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background-color: #f8f8f8;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+}
+
+.card h3 {
+  margin: 0 0 20px;
+  text-align: center;
+  color: #646cff;
+  font-size: 26px;
+  overflow-wrap: break-word;
+}
+
+.card p {
+  margin: 10px 0;
+  color: #5d6280;
+  font-size: 17px;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
+.card strong {
+  color: #555;
+}
+
+.card p:nth-last-child(1) {
+  margin-top: auto;
+  padding-top: 16px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #646cff;
+  text-align: center;
+}
+
+.card p:nth-last-child(1) strong {
+  color: #646cff;
+}
+
+@media (max-width: 600px) {
+  .lista {
+    margin-top: 30px;
+    padding: 0 12px;
+  }
+
+  .lista h2 {
+    font-size: 26px;
+  }
+
+  .card {
+    min-height: auto;
+    padding: 20px;
+  }
+
+  .card h3 {
+    font-size: 23px;
+  }
+
+  .card p {
+    font-size: 16px;
+  }
+}
+.acoes {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.acoes button {
+  flex: none;
+  width: 90px;
+  padding: 7px 10px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.acoes button:hover {
+  opacity: 0.8;
+}
+
+.botaoEditar {
+  background-color: #f0a500;
+}
+
+.botaoExcluir {
+  background-color: #d9534f;
+}
+
+.botaoCancelar {
+  background-color: #777 !important;
+}
+
+.formulario button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
